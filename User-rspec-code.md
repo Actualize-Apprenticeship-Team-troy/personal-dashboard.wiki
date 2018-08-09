@@ -49,3 +49,14 @@ module ControllerSpecHelper
   end
 end
 ```
+
+for us to use this code above we need to include these files in `rails_helper.rb`
+
+add `require 'support/controller_spec_helper'` at the top level
+
+```ruby
+RSpec.configure do |config|
+  config.include ControllerSpecHelper
+  # [...]
+end
+```
