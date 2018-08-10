@@ -60,3 +60,13 @@ RSpec.configure do |config|
   # [...]
 end
 ```
+
+- now we are ready to roll with some tests
+
+`mkdir spec/auth`
+
+`touch spec/auth/authorize_api_request_spec.rb`
+
+```ruby
+
+```
