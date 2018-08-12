@@ -89,5 +89,11 @@ Now fix the failing tests
 
 [Validation resources](https://guides.rubyonrails.org/active_record_validations.html)
 
+### Write tests for the Users controller
+
+```ruby
+
+```
+
 # Glossary
 =>  `run command in terminal`
