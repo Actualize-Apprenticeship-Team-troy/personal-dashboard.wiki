@@ -1,7 +1,7 @@
 See glossary at the bottom of this wiki
 ## Generate a User Model
 
-=> `rails g model user username email encrypted_password salt`
+=> `rails g model user username email password_digest`
 
 => `rails db:migrate`
 
