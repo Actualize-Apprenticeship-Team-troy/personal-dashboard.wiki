@@ -83,7 +83,7 @@ end
 ```
 => `rspec`
 
-Should have 12 examples, 7 failures, and 2 pending
+Should have 10 examples, 7 failures, and 2 pending
 
 Now fix the failing tests
 
@@ -136,7 +136,7 @@ RSpec.describe UsersController, type: :controller do
 end
 ```
 
-Should have 12 examples, 7 failures, and 2 pending
+Should have 13 examples, 3 failures, and 2 pending
 
 Now fix the failing tests
 
