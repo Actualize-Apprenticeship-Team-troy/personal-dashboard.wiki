@@ -130,6 +130,8 @@ RSpec.describe UsersController, type: :controller do
         users = User.all
         expect(users.length).to eq(0)
         expect(subject.request.flash[:warning]).to eq('Form is invalid')
+        expect(subject).to render_template(:new)
+
       end
     end
   end
